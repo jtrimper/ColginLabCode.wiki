@@ -7,16 +7,14 @@ WHY DO YOU NEED TO DO THAT?
 Most or all of the code you will use as a lab member will be written in MATLAB and, if it is used for a published work, ultimately uploaded to a Git repository. Likewise, you will be using standard lab code (e.g., IO functions) that you download from a Git repository in MATLAB. You may need to edit that code if you find a bug or think of a way to improve it. As such, you need to be able to edit/test your code in MATLAB, then upload those edits to GitHub. Integrating GitHub and MATLAB allows you to accomplish this task. 
 
 STEPS: 
-1.	Download and install Git for Windows from: https://gitforwindows.org/
+1. Download and install Git for Windows from: https://gitforwindows.org/
+..a. At the prompt for selecting your PATH, choose the install option to Use git from the Windows Command Prompt. This option adds Git to your PATH variable, so that MATLAB can communicate with Git.
+..b. In the section on configuring the line-ending conversions, choose the option Checkout as-is, commit as-is to avoid converting any line endings in files.
 
-a.	At the prompt for selecting your PATH, choose the install option to Use git from the Windows Command Prompt. This option adds Git to your PATH variable, so that MATLAB can communicate with Git.
+2. Open MATLAB (or close & restart) and enter the command !git. 
+..a. If everything worked correctly, usage instructions will appear. If not, an error was likely made in the installation. 
 
-b.	In the section on configuring the line-ending conversions, choose the option Checkout as-is, commit as-is to avoid converting any line endings in files.
-
-2.	Open MATLAB (or close & restart) and enter the command !git. 
-
-a.	If everything worked correctly, usage instructions will appear. If not, an error was likely made in the installation. 
-3.	There is an ESSENTIAL step that must be taken each time you work on a new repository, but you can’t do it yet. See adding ‘.gitattributes’ below. 
+3. There is an ESSENTIAL step that must be taken each time you work on a new repository, but you can’t do it yet. See adding ‘.gitattributes’ below. 
 
 TRYING IT OUT: 
 1.	If you don’t already have a GitHub account, make one at www.github.com
