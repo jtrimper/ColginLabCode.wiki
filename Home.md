@@ -3,4 +3,4 @@ This GitHub site will ultimately host the code produced and used by Dr. Laura Co
 ## Guides
 * [Coding Standards](https://github.com/jtrimper/ColginLabCode/wiki/Guides)
 
-* [Integrating Git with MATLAB](https://github.com/jtrimper/ColginLabCode/wiki/Integrating-Git-with-MATLAB)
+* [Integrating MATLAB with GIT](https://github.com/jtrimper/ColginLabCode/wiki/Integrating-Git-with-MATLAB)
