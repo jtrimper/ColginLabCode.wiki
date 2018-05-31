@@ -1,10 +1,12 @@
-**PURPOSE:**           
+#### PURPOSE:
 The purpose of this document is to guide new users through the process of integrating GitHub with MATLAB. 
 
-**WHY DO YOU WANT TO DO THIS?**           
+----
+#### WHY DO YOU WANT TO DO THIS?
 Most or all of the code you will use as a lab member will be written in MATLAB and, if it is used for a published work, ultimately uploaded to a Git repository. Likewise, you will be using standard lab code (e.g., IO functions) that you download from a Git repository in MATLAB. You may need to edit that code if you find a bug or think of a way to improve it. As such, you need to be able to edit/test your code in MATLAB, then upload those edits to GitHub. Integrating GitHub and MATLAB allows you to accomplish this task. 
 
-**STEPS:**          
+----
+#### STEPS:        
 1. Download and install Git for Windows from: https://gitforwindows.org.      
    a. At the prompt for selecting your PATH, choose the install option to **Use git from the Windows Command Prompt**.      
    b. In the section on configuring the line-ending conversions, choose the option **Checkout as-is, commit as-is** to avoid converting any line endings in files.
@@ -30,10 +32,10 @@ Most or all of the code you will use as a lab member will be written in MATLAB a
 		*.pdf -crlf -diff -merge        
 		*.jpg -crlf -diff -merge         
 		*.png -crlf -diff -merge            
-            
+----
               
 
-**STEP-BY-STEP DEMO:**           
+#### WALK-THROUGH DEMO:          
 1. If you don’t already have a GitHub account, make one at www.github.com
 
 2. Create a new branch from the master repository at: https://github.com/jtrimper/testCode     
