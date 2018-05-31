@@ -2,4 +2,4 @@ This site will ultimately host the code produced and used by Dr. Laura Colgin's 
 
 ## Guides
 [Coding Standards](https://github.com/jtrimper/ColginLabCode/wiki/Guides)
-[Integrating Git with MATLAB] (text to come)
+[Integrating Git with MATLAB](https://google.com)
