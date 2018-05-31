@@ -1,1 +1,1 @@
-asdfasdf
+Site template originally set up by Cooper Raternik, with consult by JB Trimper. 4/2018
