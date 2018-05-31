@@ -5,9 +5,10 @@ Formatting on this page has yet to be done (JT 5/2018)
 Here lies rules and pointers about what your code should look like when it resides in this repo!
 
 This doc is meant to be a place where lab members can go to ensure they understand and are following good coding practices. The document, and repo in general, was created in hopes of standardizing and heightening the quality of lab code
-Table of Contents
 
-    Functions
+##Table of Contents
+
+##Functions
         What is a function?
         Naming
         Required Documentation
