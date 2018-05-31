@@ -1,57 +1,66 @@
-Formatting on this page has yet to be done (JT 5/2018)
-------         
-----------        
+# Welcome to the Colgin Lab Coding Standards Doc
 
 Here lies rules and pointers about what your code should look like when it resides in this repo!
 
 This doc is meant to be a place where lab members can go to ensure they understand and are following good coding practices. The document, and repo in general, was created in hopes of standardizing and heightening the quality of lab code
 
-## Table of Contents
+# Table of Contents
 
-## Functions
-        What is a function?
-        Naming
-        Required Documentation
-        Recommended practices
+[//]: # (This is a comment in Markdown.)
+[//]: # (The following links go to user-content-sectionlinkname because that is how the Markdown)
+[//]: # (   translates inline html names I guess. Need to look a little more into this.)
 
-## Functions
 
->[happyLab] = write_good_code(you)
+* [Functions](#user-content-f)
+  * [What is a function?](#user-content-f-wiaf)
+  * [Naming](#user-content-f-n)
+  * [Required Documentation](#user-content-f-rd)
+  * [Recommended practices](#user-content-f-rp)
 
+<a name="f"></a>
+# Functions
+
+`[happyLab] = write_good_code(you)`
+
+
+<a name="f-wiaf"></a>
 ## What is a function?
 
-A function operates on input arguments to produce     
-       1. A desired effect on underlying file system or data, and/or     
-       2. Output arguments
+A function operates on input arguments to produce 
+ 1. a desired effect on underlying file system or data, and/or 
+ 2. output arguments
 
-Thus a function.m file should contain one and only one function (sub-functions only when specific to the code above), and from the name and header documentation it should be easy to tell the purpose and idea of the function.
+Thus a function.m file should contain one and only one function (no "sub" functions), and from the name and header documentation it should be easy to tell the purpose and idea of the function.
 
+<a name="f-n"></a>
 ## Naming your functions
-#### Rules         
-     1. Use snake_case to name your functions.
-     2. Function names should generally be of form action_adj_noun.m
 
-#### Good examples:
+### Rules
+1. Use **snake\_case** to name your functions.
+2. Function names should generally be of form action\_adj\_noun.m
 
-    - find_lfp_events.m
-    - get_head_direction.m
+### Good examples: 
+* find\_lfp\_events.m
+* get\_head\_direction.m
 
+<a name="f-rd"></a>
 ## Required documentation
 
 In each function, immediately below your ONE function declaration should be a thorough comment describing the function purpose, inputs, and outputs.
-#### Format
 
-    Repeat the function header. This way, when someone calls help your_function_name the function header is regurgitated with the rest of the header doc.
-    PURPOSE: One sentence describing function purpose concisely.
-    INPUT: Describe function inputs - their shape, purpose, and maybe a good default or suggestion.
-    OUTPUT: Describe function outputs - their shape and purpose.
-    Initials, creation date
-    "Colgin Lab" at the very bottom
-    "EDIT - " followed by initials and edit date for subsequent edits
+### Format
+1. Repeat the function header. This way, when someone calls `help your_function_name` the function header is regurgitated with the rest of the header doc.
+2. PURPOSE: One sentence describing function purpose concisely.
+3. INPUT: Describe function inputs - their _shape_, _purpose_, and maybe a good default or suggestion.
+4. OUTPUT: Describe function outputs - their _shape_ and _purpose_. 
+5. Initials, creation date
+6. "Colgin Lab" at the very bottom
+7.  "EDIT - " followed by initials and edit date for subsequent edits
 
-#### Example
 
->% function evInds = find_lfp_events(eegData, eegSf, pkThresh, edgeThresh, minDur)
+### Example
+```matlab
+% function evInds = find_lfp_events(eegData, eegSf, pkThresh, edgeThresh, minDur)
 %
 % PURPOSE: 
 %  To get the edge indices for oscillatory events that meet the criteria specified. 
@@ -85,23 +94,27 @@ In each function, immediately below your ONE function declaration should be a th
 % Colgin Lab
 %
 % EDIT - CDR 04/2018
+```
 
-Recommended Practices
-Spacing between loops, if-else sections, etc
+<a name="f-rp"></a>
+##  Recommended Practices
 
+### Spacing between loops, if-else sections, etc
 Use a lot of space. That way the code is easier to read.
-Comments
 
-    Use %% comments to delimit different "sections" of your function. E.g., parsing inputs vs. generating outputs. Separate into as many "sections" as you need, but only as you need to separate.
-    A summative, concise comment is recommended before blocks of code and in-line with confusing code.
-    When in doubt, comment.
+### Comments
 
-Structure arrays
+1. Use %% comments to delimit different "sections" of your function. E.g., parsing inputs vs. generating outputs. Separate into as many "sections" as you need, but only as you need to separate.
+2. A summative, concise comment is recommended before blocks of code and in-line with confusing code.
+3. When in doubt, comment.
 
-As your number of input and output parameters to your function grow, consider consolidating these into structure arrays, Matlab objects that allow you to associate field-value pairs within a single object.
-DO
+### Structure arrays
+As your number of input and output parameters to your function grow, consider consolidating these into _structure arrays_, Matlab objects that allow you to associate field-value pairs within a single object.
 
+### DO
 Follow above recommendations, comment and clean your code, and be proud of your code. A good question to ask yourself - would you be proud to distribute this code with any papers you (or others) publish?
-DO NOT
 
-Start functions with clear all; close all; etc or read in raw data from hard-coded directories.
+### DO NOT
+Start functions with `clear all; close all; etc` or read in raw data from hard-coded directories.
+
+
