@@ -8,9 +8,13 @@ Most or all of the code you will use as a lab member will be written in MATLAB a
 
 STEPS: 
 1.	Download and install Git for Windows from: https://gitforwindows.org/
+
 a.	At the prompt for selecting your PATH, choose the install option to Use git from the Windows Command Prompt. This option adds Git to your PATH variable, so that MATLAB can communicate with Git.
+
 b.	In the section on configuring the line-ending conversions, choose the option Checkout as-is, commit as-is to avoid converting any line endings in files.
+
 2.	Open MATLAB (or close & restart) and enter the command !git. 
+
 a.	If everything worked correctly, usage instructions will appear. If not, an error was likely made in the installation. 
 3.	There is an ESSENTIAL step that must be taken each time you work on a new repository, but you can’t do it yet. See adding ‘.gitattributes’ below. 
 
