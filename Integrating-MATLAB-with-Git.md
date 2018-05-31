@@ -1,4 +1,4 @@
-**PURPOSE: **
+**PURPOSE:**
 The purpose of this document is to guide new users through the process of integrating GitHub with MATLAB. 
 
 **WHY DO YOU NEED TO DO THAT?**
@@ -14,7 +14,7 @@ Most or all of the code you will use as a lab member will be written in MATLAB a
 
 3. There is an _**ESSENTIAL**_ step that must be taken each time you work on a new repository, but you can’t do it yet. See adding ‘.gitattributes’ below. 
 
-**TRYING IT OUT: **
+**TRYING IT OUT:**
 1.	If you don’t already have a GitHub account, make one at www.github.com
 2.	Create a new branch from the master repository at: https://github.com/jtrimper/testCode
 a.	Click ‘Branch: master’
