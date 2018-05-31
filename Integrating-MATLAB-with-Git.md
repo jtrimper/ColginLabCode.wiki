@@ -5,7 +5,7 @@ WHY DO YOU NEED TO DO THAT?
 Most or all of the code you will use as a lab member will be written in MATLAB and, if it is used for a published work, ultimately uploaded to a Git repository. Likewise, you will be using standard lab code (e.g., IO functions) that you download from a Git repository in MATLAB. You may need to edit that code if you find a bug or think of a way to improve it. As such, you need to be able to edit/test your code in MATLAB, then upload those edits to GitHub. Integrating GitHub and MATLAB allows you to accomplish this task. 
 
 STEPS:
-1. Download and install Git for Windows from: https://gitforwindows.org. 
+1. Download and install Git for Windows from: https://gitforwindows.org.      
    a. At the prompt for selecting your PATH, choose the install option to Use git from the Windows Command Prompt. 
 
 STEPS: 
