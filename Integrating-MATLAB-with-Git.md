@@ -6,7 +6,7 @@ Most or all of the code you will use as a lab member will be written in MATLAB a
 
 STEPS:
 1. Download and install Git for Windows from: https://gitforwindows.org. 
-a. At the prompt for selecting your PATH, choose the install option to Use git from the Windows Command Prompt. 
+   a. At the prompt for selecting your PATH, choose the install option to Use git from the Windows Command Prompt. 
 
 STEPS: 
 1. Download and install Git for Windows from: https://gitforwindows.org/
