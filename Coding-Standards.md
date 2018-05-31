@@ -6,42 +6,40 @@ Here lies rules and pointers about what your code should look like when it resid
 
 This doc is meant to be a place where lab members can go to ensure they understand and are following good coding practices. The document, and repo in general, was created in hopes of standardizing and heightening the quality of lab code
 
-##Table of Contents
+## Table of Contents
 
-##Functions
+## Functions
         What is a function?
         Naming
         Required Documentation
         Recommended practices
 
-Functions
+## Functions
 
-[happyLab] = write_good_code(you)
+>[happyLab] = write_good_code(you)
 
-What is a function?
+## What is a function?
 
-A function operates on input arguments to produce
+A function operates on input arguments to produce     
+       1. A desired effect on underlying file system or data, and/or     
+       2. Output arguments
 
-    a desired effect on underlying file system or data, and/or
-    output arguments
+Thus a function.m file should contain one and only one function (sub-functions only when specific to the code above), and from the name and header documentation it should be easy to tell the purpose and idea of the function.
 
-Thus a function.m file should contain one and only one function (no "sub" functions), and from the name and header documentation it should be easy to tell the purpose and idea of the function.
+## Naming your functions
+#### Rules         
+     1. Use snake_case to name your functions.
+     2. Function names should generally be of form action_adj_noun.m
 
-Naming your functions
-Rules
+#### Good examples:
 
-    Use snake_case to name your functions.
-    Function names should generally be of form action_adj_noun.m
+    - find_lfp_events.m
+    - get_head_direction.m
 
-Good examples:
-
-    find_lfp_events.m
-    get_head_direction.m
-
-Required documentation
+## Required documentation
 
 In each function, immediately below your ONE function declaration should be a thorough comment describing the function purpose, inputs, and outputs.
-Format
+#### Format
 
     Repeat the function header. This way, when someone calls help your_function_name the function header is regurgitated with the rest of the header doc.
     PURPOSE: One sentence describing function purpose concisely.
@@ -51,9 +49,9 @@ Format
     "Colgin Lab" at the very bottom
     "EDIT - " followed by initials and edit date for subsequent edits
 
-Example
+#### Example
 
-% function evInds = find_lfp_events(eegData, eegSf, pkThresh, edgeThresh, minDur)
+>% function evInds = find_lfp_events(eegData, eegSf, pkThresh, edgeThresh, minDur)
 %
 % PURPOSE: 
 %  To get the edge indices for oscillatory events that meet the criteria specified. 
