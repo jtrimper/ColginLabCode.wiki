@@ -18,12 +18,12 @@ Most or all of the code you will use as a lab member will be written in MATLAB a
 
 **TRYING IT OUT:**
 1. If you don’t already have a GitHub account, make one at www.github.com
-2. Create a new branch from the master repository at: https://github.com/jtrimper/testCode
-a. Click ‘Branch: master’
-b. Enter the name ‘testBranch’ in the text box.
-c. Hit ‘Create branch…’
-3. Now go to MATLAB. In the ‘Current Folder’ window within the MATLAB GUI, right click and go to Source Control>ManageFiles.
-a. If you don’t see the ‘Current Folder’ window, click the ‘Home’ tab, then go to ‘Layout’ and select the option to show ‘Current Folder’
+2. Create a new branch from the master repository at: https://github.com/jtrimper/testCode     
+   a. Click ‘Branch: master’     
+   b. Enter the name ‘testBranch’ in the text box.     
+   c. Hit ‘Create branch…’
+3. Now go to MATLAB. In the ‘Current Folder’ window within the MATLAB GUI, right click and go to Source Control>ManageFiles.      
+   a. If you don’t see the ‘Current Folder’ window, click the ‘Home’ tab, then go to ‘Layout’ and select the option to show ‘Current Folder’     
 4. For ‘Source control integration,’ select ‘Git’ from the pulldown menu. 
 5. For ‘Repository Path,’ paste in the HTTPS address copied from the green ‘Clone or download’ tab on the GitHub ‘testBranch’ page you were just at a moment ago.
 6. For ‘Sandbox,’ select the folder into which you will be downloading the test GitHub repository
