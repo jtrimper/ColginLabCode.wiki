@@ -1,1 +1,1 @@
-Site template originally set up by Cooper Raternik, with consult by JB Trimper (4/2018). 
+Site template originally set up by Cooper Raternik, with consult by JB Trimper (4/2018). Maintained by JB Trimper.
