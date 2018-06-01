@@ -3,6 +3,6 @@ This GitHub site will ultimately host the code produced and used by Dr. Laura Co
 ## Guides
 * [Coding Standards](https://github.com/jtrimper/ColginLabCode/wiki/Coding-Standards)
 
-* [Integrating MATLAB with GIT](https://github.com/jtrimper/ColginLabCode/wiki/Integrating-Git-with-MATLAB)
+* [Integrating MATLAB with GIT](https://github.com/jtrimper/ColginLabCode/wiki/Integrating-MATLAB-with-Git)
 
 * [Intro to LFP Analyses](https://github.com/jtrimper/ColginLabCode/wiki/Intro-to-LFP-Analyses)
