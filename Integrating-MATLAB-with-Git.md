@@ -14,7 +14,7 @@ Most or all of the code you will use as a lab member will be written in MATLAB a
 2. Open MATLAB (or close & restart) and enter the command **!git**.      
    a. If everything worked correctly, usage instructions will appear. If not, an error was likely made in the installation. 
 
-3. Add a **'.gitattributes'** m file to your sandbox (local repository folder) that contains the following lines (see demo steps below for step-by-step):           
+3. Add a **'.gitattributes'** file to your sandbox (local repository folder) that contains the following lines (see demo steps below for step-by-step):           
    >*.mlx -crlf -diff -merge     
       *.mat -crlf -diff -merge     
 		*.fig -crlf -diff -merge     
