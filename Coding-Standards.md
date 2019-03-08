@@ -38,11 +38,11 @@ Thus a function.m file should contain one and only one function, and from the na
 
 ### Rules
 1. Use **snake\_case** to name your functions.
-2. Function names should generally be of int the form projectName\_action\_adj\_noun.m
+2. Function names should generally be in the form action\_adj\_noun.m
 
 ### Good examples: 
-* gammaProj\_find\_lfp\_events.m
-* corrProj\_get\_head\_direction.m
+* find\_lfp\_events.m
+* get\_head\_direction.m
 
 <a name="f-rd"></a>
 ## Required documentation
