@@ -1,6 +1,6 @@
 # Welcome to the Colgin Lab Coding Standards Doc
 
-Here lies rules and pointers about what your code should look like when it resides in this repo!
+Here lie rules and pointers about what your code should look like when it resides in this repo!
 
 This doc is meant to be a place where lab members can go to ensure they understand and are following good coding practices. The document, and repo in general, was created in hopes of standardizing and heightening the quality of lab code
 
@@ -28,20 +28,21 @@ This doc is meant to be a place where lab members can go to ensure they understa
 
 A function operates on input arguments to produce 
  1. a desired effect on underlying file system or data, and/or 
- 2. output arguments
+ 2. output arguments to be subsequently used/manipulated, and/or
+ 3. graphs!
 
-Thus a function.m file should contain one and only one function (no "sub" functions), and from the name and header documentation it should be easy to tell the purpose and idea of the function.
+Thus a function.m file should contain one and only one function, and from the name and header documentation it should be easy to tell the purpose and idea of the function. [Avoid sub-functions when possible with MATLAB code]. 
 
 <a name="f-n"></a>
 ## Naming your functions
 
 ### Rules
 1. Use **snake\_case** to name your functions.
-2. Function names should generally be of form action\_adj\_noun.m
+2. Function names should generally be of int the form projectName\_action\_adj\_noun.m
 
 ### Good examples: 
-* find\_lfp\_events.m
-* get\_head\_direction.m
+* gammaProj\_find\_lfp\_events.m
+* corrProj\_get\_head\_direction.m
 
 <a name="f-rd"></a>
 ## Required documentation
